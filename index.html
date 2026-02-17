@@ -1,1 +1,84 @@
 
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Aruna 🎂</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background: linear-gradient(to right, #ff758c, #ff7eb3);
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+h1 {
+    margin-top: 100px;
+    font-size: 50px;
+    color: white;
+    animation: glow 1.5s infinite alternate;
+}
+
+h2 {
+    font-size: 35px;
+    color: yellow;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px white; }
+    to { text-shadow: 0 0 30px gold; }
+}
+
+.balloon {
+    position: absolute;
+    bottom: -100px;
+    font-size: 40px;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-100vh); }
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    background: white;
+    color: #ff4081;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: gold;
+    color: black;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>🎉 Happy Birthday 🎉</h1>
+<h2>Aruna 💖</h2>
+
+<button onclick="showMessage()">Click for Surprise 🎁</button>
+
+<div class="balloon" style="left:10%;">🎈</div>
+<div class="balloon" style="left:30%; animation-delay:2s;">🎈</div>
+<div class="balloon" style="left:50%; animation-delay:4s;">🎈</div>
+<div class="balloon" style="left:70%; animation-delay:1s;">🎈</div>
+<div class="balloon" style="left:90%; animation-delay:3s;">🎈</div>
+
+<script>
+function showMessage() {
+    alert("Dear Aruna 💕\nWishing you a day filled with love, joy, and happiness! 🎂✨\nMay all your dreams come true!");
+}
+</script>
+
+</body>
+</html>
